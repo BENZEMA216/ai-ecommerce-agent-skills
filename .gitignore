@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+node_modules/
+*.pyc
+.clawhub/
+_meta.json
+*.lock
+package-lock.json
+.DS_Store
